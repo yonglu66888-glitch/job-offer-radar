@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# WorkBuddy 运行时生成的会话标记（不应提交）
+.created-by-session
+.pending-preview-session
+
+# 临时文件
+*.tmp
+*.log

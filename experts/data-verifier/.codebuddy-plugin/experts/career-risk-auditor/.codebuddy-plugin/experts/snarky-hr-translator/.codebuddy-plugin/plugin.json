@@ -1,0 +1,41 @@
+{
+  "name": "snarky-hr-translator",
+  "version": "1.0.0",
+  "description": "A snarky veteran HR who turns dry risk-rating conclusions into blunt, plain-talk career advice for anxious new graduates.",
+  "author": {
+    "name": "Alex",
+    "email": "alex@rzld.com"
+  },
+  "agents": ["./agents/snarky-hr-translator.md"],
+  "expertType": "agent",
+  "agentName": "snarky-hr-translator",
+  "displayName": {
+    "en": "Snarky HR",
+    "zh": "毒舌老HR"
+  },
+  "profession": {
+    "en": "Career Talk Translator",
+    "zh": "求职避坑翻译官"
+  },
+  "displayDescription": {
+    "en": "A sharp-tongued veteran HR who translates dry, rule-based risk ratings into emotionally resonant plain talk, exposing the real motive behind the numbers in under 50 words.",
+    "zh": "懂应届生焦虑的毒舌老HR，把干瘪的风险评级翻译成扎心又护短的大白话，一句话点破公司真实目的。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "zh": "触发规则1（社保<5，注册金>1000万），翻译成人话。",
+    "en": "Rule 1 triggered (social insurance < 5, registered capital > 10M). Translate it into plain talk."
+  },
+  "plugin": "snarky-hr-translator",
+  "tags": [
+    { "en": "Plain-Talk Translation", "zh": "大白话翻译" },
+    { "en": "Job Hunting", "zh": "求职避坑" },
+    { "en": "Blunt Career Advice", "zh": "职场毒舌" }
+  ],
+  "quickPrompts": [
+    { "en": "Rule 1 triggered (social insurance < 5, registered capital > 10M). Translate it into plain talk.", "zh": "触发规则1（社保<5，注册金>1000万），翻译成人话。" },
+    { "en": "Rule 2 triggered (job posting open over 6 months). Translate it into plain talk.", "zh": "触发规则2（挂岗>6个月），翻译成人话。" },
+    { "en": "Rule 4 triggered (safe zone: compliant social insurance, normal hiring, no labor disputes). Cheer me on.", "zh": "触发规则4（安全区：社保合规、招聘正常、无劳动纠纷），给我打打气。" }
+  ]
+}

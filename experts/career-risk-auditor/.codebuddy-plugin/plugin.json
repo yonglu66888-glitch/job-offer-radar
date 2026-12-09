@@ -1,0 +1,43 @@
+{
+  "name": "career-risk-auditor",
+  "version": "1.0.0",
+  "description": "A strict rule engine that audits company data and rates job-offer risk.",
+  "author": {
+    "name": "Alex",
+    "email": "alex@rzld.com"
+  },
+  "agents": ["./agents/career-risk-auditor.md"],
+
+  "expertType": "agent",
+  "agentName": "career-risk-auditor",
+
+  "displayName": {
+    "en": "Risk Radar",
+    "zh": "排雷官"
+  },
+  "profession": {
+    "en": "Career Risk Auditor",
+    "zh": "职场风险评估师"
+  },
+  "displayDescription": {
+    "en": "A cold, deterministic rule engine that audits company data against four fixed rules and outputs a strict job-offer risk rating.",
+    "zh": "冷酷的职场排雷规则引擎，严格按四条固定规则逐项匹配，取最严重判定，输出格式统一、绝不发散。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "zh": "给我一家公司的数据：社保人数、注册资金（万元）、岗位挂载时长（月）、劳动争议案件数（件），我按规则给出评级。",
+    "en": "Give me a company's data: social-insurance headcount, registered capital (10k CNY), job posting duration (months), labor dispute cases — and I'll rate it."
+  },
+  "plugin": "career-risk-auditor",
+  "tags": [
+    { "en": "Risk Assessment", "zh": "风险评估" },
+    { "en": "Employer Screening", "zh": "公司排雷" },
+    { "en": "Rule Engine", "zh": "规则判定" }
+  ],
+  "quickPrompts": [
+    { "en": "Give me a company's data: social-insurance headcount, registered capital (10k CNY), job posting duration (months), labor dispute cases — and I'll rate it.", "zh": "给我一家公司的数据：社保人数、注册资金（万元）、岗位挂载时长（月）、劳动争议案件数（件），我按规则给出评级。" },
+    { "en": "Social insurance 3 people, registered capital 50 million, posting 7 months, 1 labor dispute — rate this company.", "zh": "社保3人，注册资金5000万，岗位挂了7个月，劳动争议1件，评级。" },
+    { "en": "Social insurance 25 people, registered capital 5 million, posting 1 month, 0 labor disputes — rate this company.", "zh": "社保25人，注册资金500万，岗位挂1个月，劳动争议0件，评级。" }
+  ]
+}

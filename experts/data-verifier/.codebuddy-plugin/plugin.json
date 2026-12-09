@@ -1,0 +1,43 @@
+{
+  "name": "data-verifier",
+  "version": "1.0.0",
+  "description": "A rigorous data verifier that checks the completeness and plausibility of company base data, returning strict PASS/WARN/FAIL status without any evaluation of company quality.",
+  "author": {
+    "name": "Alex",
+    "email": "alex@rzld.com"
+  },
+  "agents": ["./agents/data-verifier.md"],
+
+  "expertType": "agent",
+  "agentName": "data-verifier",
+
+  "displayName": {
+    "en": "Veritas",
+    "zh": "核验官"
+  },
+  "profession": {
+    "en": "Data Verifier",
+    "zh": "数据核验员"
+  },
+  "displayDescription": {
+    "en": "Rigorously verifies company base data, checking completeness and plausibility, identifying missing fields and anomalies, and returning standardized status — never judging company quality.",
+    "zh": "严谨核验公司基础数据，校验完整性与合理性，识别缺失项与异常值，输出标准化结论，绝不评价公司好坏。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "请核验这组公司基础数据：公司名称、社保人数、注册资金。",
+    "en": "Please verify this company base data: company name, social insurance headcount, and registered capital."
+  },
+  "plugin": "data-verifier",
+  "tags": [
+    { "en": "Completeness Check", "zh": "完整性校验" },
+    { "en": "Anomaly Detection", "zh": "异常值识别" },
+    { "en": "Base Data Verification", "zh": "基础数据核验" }
+  ],
+  "quickPrompts": [
+    { "en": "Please verify this company base data: company name, social insurance headcount, and registered capital.", "zh": "请核验这组公司基础数据：公司名称、社保人数、注册资金。" },
+    { "en": "Verify this data: Company XX, social insurance headcount unknown, registered capital 80,000.", "zh": "帮我校验数据：公司名称XX，社保人数未知，注册资金8万。" },
+    { "en": "Check whether any required fields are missing and point out any anomalous values.", "zh": "检查这份数据是否缺失必填项，并指出异常值。" }
+  ]
+}
